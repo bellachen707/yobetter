@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>国际营养品牌全球购整合解决方案</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      color: #0f172a;
+      background: #f7f8f5;
+    }
+    a { text-decoration: none; color: inherit; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .nav {
+      max-width: 1180px; margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 18px 24px;
+    }
+    .logo { font-size: 20px; font-weight: 800; }
+    .navlinks { display: flex; gap: 28px; color: #475569; font-size: 14px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: #0f172a;
+      color: white;
+      font-weight: 700;
+    }
+    .btn.light {
+      background: white;
+      color: #0f172a;
+    }
+    .hero {
+      max-width: 1180px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.1fr .9fr;
+      gap: 48px; align-items: center;
+      padding: 90px 24px;
+    }
+    .tag {
+      display: inline-block;
+      background: white;
+      padding: 10px 18px;
+      border-radius: 999px;
+      color: #475569;
+      font-weight: 700;
+      box-shadow: 0 8px 24px rgba(15,23,42,.06);
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: 60px;
+      line-height: 1.08;
+      letter-spacing: -2px;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 20px;
+      line-height: 1.8;
+      color: #475569;
+      margin: 28px 0;
+    }
+    .hero-card {
+      background: #0f172a;
+      color: white;
+      border-radius: 36px;
+      padding: 36px;
+      box-shadow: 0 24px 60px rgba(15,23,42,.22);
+    }
+    .mini-card {
+      background: rgba(255,255,255,.1);
+      border-radius: 28px;
+      padding: 26px;
+      margin-bottom: 18px;
+    }
+    .mini-card h3 { font-size: 26px; margin: 0 0 10px; }
+    .mini-card p { color: rgba(255,255,255,.72); margin: 0; line-height: 1.7; }
+    section { padding: 82px 24px; }
+    .white { background: white; }
+    .dark { background: #0f172a; color: white; }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    .eyebrow {
+      color: #64748b;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h2 { font-size: 42px; margin: 0 0 42px; letter-spacing: -1px; }
+    .grid4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+    .grid3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .grid2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+    .card {
+      background: #f7f8f5;
+      border: 1px solid #eef0ec;
+      border-radius: 28px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(15,23,42,.04);
+    }
+    .card.white-card { background: white; }
+    .card h3 { margin: 0 0 14px; font-size: 24px; }
+    .card p { color: #64748b; line-height: 1.8; margin: 0; }
+    .check {
+      display: flex; gap: 12px; align-items: flex-start;
+      margin: 15px 0;
+      color: #334155;
+      font-size: 17px;
+    }
+    .check:before {
+      content: "✓";
+      width: 24px; height: 24px;
+      border-radius: 50%;
+      background: #0f172a;
+      color: white;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+    .fit {
+      margin-top: 28px;
+      background: #f1f5f9;
+      border-radius: 18px;
+      padding: 18px;
+      font-weight: 800;
+      color: #334155;
+    }
+    .dark p { color: rgba(255,255,255,.72); line-height: 1.8; max-width: 760px; }
+    .dark-item {
+      background: rgba(255,255,255,.1);
+      border-radius: 18px;
+      padding: 20px;
+      color: rgba(255,255,255,.92);
+    }
+    .platform {
+      background: white;
+      border-radius: 20px;
+      padding: 22px;
+      text-align: center;
+      font-weight: 800;
+      box-shadow: 0 10px 30px rgba(15,23,42,.04);
+    }
+    .cta {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #0f172a;
+      color: white;
+      border-radius: 36px;
+      padding: 56px 40px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(15,23,42,.18);
+    }
+    .cta h2 { margin-bottom: 18px; }
+    .cta p { color: rgba(255,255,255,.72); line-height: 1.8; font-size: 18px; }
+    @media (max-width: 900px) {
+      .hero, .grid2, .grid3, .grid4 { grid-template-columns: 1fr; }
+      .navlinks { display: none; }
+      h1 { font-size: 42px; }
+      h2 { font-size: 32px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="logo">Global Nutrition Solution</div>
+      <nav class="navlinks">
+        <a href="#solution">解决方案</a>
+        <a href="#qualification">资质能力</a>
+        <a href="#platform">平台资源</a>
+        <a href="#contact">联系我们</a>
+      </nav>
+      <a class="btn" href="#contact">咨询合作</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="tag">美国品牌 × 北美生产 × 全球购平台整合</div>
+        <h1>国际营养品牌<br>全球购整合解决方案</h1>
+        <p>为跨境营养保健品牌提供从海外品牌、北美生产、全球购资质、专家背书到平台开店运营的一站式落地服务。</p>
+        <a class="btn" href="#solution">查看解决方案 →</a>
+      </div>
+      <div class="hero-card">
+        <div class="mini-card">
+          <h3>双海外生产体系</h3>
+          <p>美国生产 / 加拿大生产均可支持，适配不同品牌定位与渠道节奏。</p>
+        </div>
+        <div class="mini-card">
+          <h3>全球购合规链路</h3>
+          <p>支持品牌、工厂、产品、平台审核等核心资质资料准备。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="solution" class="white">
+      <div class="wrap">
+        <div class="eyebrow">Core Services</div>
+        <h2>我们提供的核心服务</h2>
+        <div class="grid4">
+          <div class="card"><h3>海外品牌体系</h3><p>支持美国品牌 + 美国生产，或美国品牌 + 加拿大生产两种全球购模式。</p></div>
+          <div class="card"><h3>全球购资质支持</h3><p>提供平台开店所需工厂、产品、品牌、主体等合规资料支持。</p></div>
+          <div class="card"><h3>专家背书资源</h3><p>对接国际营养学博士、科研机构、实验室与学术资源。</p></div>
+          <div class="card"><h3>平台开店与运营</h3><p>支持抖音全球购、天猫国际、京东健康、阿里健康等平台链接与运营。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>国际营养品牌双生产体系</h2>
+        <div class="grid2">
+          <div class="card white-card">
+            <h3>美国品牌 + 美国生产</h3>
+            <div class="check">美国原装认知更强</div>
+            <div class="check">FDA体系国际信任度高</div>
+            <div class="check">更适合高端品牌定位</div>
+            <div class="check">适合长期国际化品牌建设</div>
+            <div class="fit">适合：高端营养品 / 高客单品牌</div>
+          </div>
+          <div class="card white-card">
+            <h3>美国品牌 + 加拿大生产</h3>
+            <div class="check">加拿大GMP体系成熟</div>
+            <div class="check">更适合全球购平台审核</div>
+            <div class="check">成本与交期更优</div>
+            <div class="check">适合快速起盘与渠道铺设</div>
+            <div class="fit">适合：抖音全球购 / 天猫国际</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="qualification" class="dark">
+      <div class="wrap">
+        <h2>全球购平台资质整合能力</h2>
+        <p>支持开店审核所需的海外主体、品牌商标、工厂生产、产品检测、海关物流等关键资料链路。</p>
+        <div class="grid3" style="margin-top: 34px;">
+          <div class="dark-item">美国 / 加拿大公司主体</div>
+          <div class="dark-item">海外对公账户与海牙认证</div>
+          <div class="dark-item">美国 USPTO 第5类 R标</div>
+          <div class="dark-item">FDA / GMP / 自由销售证</div>
+          <div class="dark-item">原产地证明与检测报告</div>
+          <div class="dark-item">CIQ / 海关备案 / 保税仓体系</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="platform">
+      <div class="wrap">
+        <h2>全球购平台资源</h2>
+        <div class="grid4">
+          <div class="platform">Amazon VC</div>
+          <div class="platform">TikTok Shop</div>
+          <div class="platform">天猫国际超市</div>
+          <div class="platform">阿里健康海外旗舰店</div>
+          <div class="platform">京东健康海外旗舰店</div>
+          <div class="platform">抖音海外旗舰店</div>
+          <div class="platform">拼多多海外旗舰店</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="white">
+      <div class="cta">
+        <h2>让跨境营养品牌更快落地</h2>
+        <p>从海外品牌、工厂资质、专家背书到全球购平台开店运营，提供完整链路支持。</p>
+        <a class="btn light" href="#">获取合作方案</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
